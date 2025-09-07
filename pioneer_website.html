@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pioneer Fabrics</title>
+  <style>
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+    body {font-family: Arial, sans-serif; line-height: 1.6; color: #333;}
+    header {background: #002147; color: #fff; padding: 20px 40px; text-align: center;}
+    header h1 {font-size: 2.5rem;}
+    header p {font-size: 1.2rem;}
+
+    nav {background: #004080; display: flex; justify-content: center;}
+    nav a {color: #fff; padding: 15px 20px; text-decoration: none; font-weight: bold;}
+    nav a:hover {background: #0059b3;}
+
+    section {padding: 50px 40px;}
+    .hero {background: url('https://picsum.photos/1200/400?fabric') no-repeat center/cover; color: #fff; text-align: center; padding: 100px 20px;}
+    .hero h2 {font-size: 2.5rem; margin-bottom: 15px;}
+    .hero p {font-size: 1.2rem;}
+
+    .about, .products, .why, .contact {max-width: 1100px; margin: auto;}
+    h2 {color: #002147; margin-bottom: 20px;}
+    .products-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;}
+    .product-card {border: 1px solid #ddd; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 6px rgba(0,0,0,0.1);}
+    .product-card img {width: 100%; height: 180px; object-fit: cover;}
+    .product-card h3 {padding: 10px; background: #004080; color: #fff;}
+    .product-card p {padding: 10px;}
+
+    footer {background: #002147; color: #fff; text-align: center; padding: 20px;}
+    .contact-info p {margin: 8px 0;}
+    form input, form textarea {width: 100%; padding: 10px; margin: 8px 0; border: 1px solid #ccc; border-radius: 5px;}
+    form button {background:#004080; color:#fff; padding:10px 20px; border:none; cursor:pointer; border-radius:5px;}
+    form button:hover {background:#0059b3;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pioneer Fabrics</h1>
+    <p>Manufacturer of Premium Garment Labels</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#why">Why Us</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h2>Quality Labels, Trusted Worldwide</h2>
+    <p>Delivering excellence in textiles and garment accessories.</p>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>Pioneer Fabrics is a leading manufacturer of high-quality garment labels, trusted by top brands across the globe. With years of experience, we focus on innovation, quality, and customer satisfaction.</p>
+  </section>
+
+  <section id="products" class="products">
+    <h2>Our Products</h2>
+    <div class="products-grid">
+      <div class="product-card">
+       <img src="https://5.imimg.com/data5/SELLER/Default/2024/4/409878246/WS/WI/FJ/11019494/name-labels-for-hostel-students-500x500.jpg" alt="Garment Labels">
+        <h3>Premium Fabrics</h3>
+        <p>Soft, durable, and elegant fabrics for fashion and industrial use.</p>
+      </div>
+      <div class="product-card">
+        <img src="https://5.imimg.com/data5/SELLER/Default/2024/4/409876884/BT/II/LP/11019494/apparel-branding-customized-accessories-500x500.jpg" alt="Labels">
+        <h3>Garment Labels</h3>
+        <p>Custom-designed woven and satin labels for your brand identity.</p>
+      </div>
+      <div class="product-card">
+        <img src="https://picsum.photos/400/250?design" alt="Custom">
+        <h3>Custom Solutions</h3>
+        <p>Tailored textile and labeling solutions to meet your unique needs.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" class="why">
+    <h2>Why Choose Pioneer Fabrics?</h2>
+    <ul>
+      <li>✔ Premium quality products</li>
+      <li>✔ On-time delivery</li>
+      <li>✔ Global client base</li>
+      <li>✔ Customization & innovation</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-info">
+      <p><b>Address:</b> Pioneer Fabrics, Tirupur, India</p>
+      <p><b>Phone:</b> +91 8973002269</p>
+      <p><b>Email:</b> pioneerfabs15@gmail.com</p>
+    </div>
+
+    <!-- Contact Form -->
+    <form action="mailto:pioneerfabs15@gmail.com" method="post" enctype="text/plain">
+      <label>Name:</label>
+      <input type="text" name="name" required>
+      
+      <label>Email:</label>
+      <input type="email" name="email" required>
+      
+      <label>Message:</label>
+      <textarea name="message" rows="5" required></textarea>
+      
+      <button type="submit">Send</button>
+    </form>
+
+    <!-- Google Map Embed -->
+    <div style="margin-top:20px;">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3912.490482963024!2d77.3457!3d11.1085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba90f0a8c!2sTirupur%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1700000000000" 
+        width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Pioneer Fabrics | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
